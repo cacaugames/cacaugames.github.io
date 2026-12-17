@@ -18,7 +18,7 @@
     a.catalog-cover:focus-visible, a.small-icon:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
     a.small-icon img { display: block; border-radius: inherit; }
   </style>
-  <link rel="stylesheet" href="catalogo/vitrine.css">
+  <link rel="stylesheet" href="catalogo/vitrine.css?v=catalogo-compacto">
 </head>
 <body>
   <header><a class="brand" href="#top">cacau<span>games</span></a><nav><a href="#jogos">Jogos</a><a href="privacy-policy.html">Privacidade</a></nav></header>
@@ -27,12 +27,11 @@
       <div class="world" aria-hidden="true"><div class="mascot-glow"></div><span class="star s1">✦</span><span class="star s2">✦</span><span class="star s3">✦</span><img class="mascot" src="cacau-games-logo.png" alt=""></div>
       <div class="hero-copy"><div class="eyebrow">Jogos feitos no Brasil</div><h1>Cacau<br>Games</h1><p>Desafios de lógica com personalidade, feitos para caber em uma pausa e ficar na memória.</p><a class="cta" href="#jogos">Conheça os jogos <span>↓</span></a></div>
     </section>
-    <section class="section intro"><h2>Jogar, pensar<br>e respirar.</h2><p>Criamos puzzles acessíveis, bonitos e diretos ao ponto. Sem contas obrigatórias: abra, entenda e comece a jogar.</p></section>
     <section class="section games" id="jogos" aria-labelledby="titulo-jogos">
       <div class="catalog-shell">
         <p class="catalog-kicker">A coleção Cacau Games</p>
         <h2 id="titulo-jogos">Conheça os jogos</h2>
-        <nav class="catalog-nav" aria-label="Seções do catálogo"><a href="#novo-visual">Novo visual</a><a href="#mais-jogos">Mais jogos</a><a href="#utilitarios">Apps úteis</a><a href="#aventura">Aventura</a></nav>
+        <nav class="catalog-nav" aria-label="Seções do catálogo"><a href="#novo-visual">Novo visual</a><a href="#aventura">Aventura e casuais</a><a href="#mais-jogos">Mais jogos</a><a href="#utilitarios">Apps úteis</a></nav>
         <!-- A ordem é editorial. Manter os jogos na sequência aprovada e atualizar as artes quando a nova ficha estiver pública. -->
         <section class="catalog-group" id="novo-visual" aria-labelledby="novo-visual-title">
           <h3 id="novo-visual-title">De cara nova</h3>
@@ -74,6 +73,19 @@
         <div class="catalog-copy"><h4>Criptograma</h4><p>Use as pistas para decifrar frases, letra por letra.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.jornadadaspalavras" aria-label="Ver Criptograma no Google Play">Google Play <span aria-hidden="true">↗</span></a></div>
       </li>
           </ol>
+        </section>
+        <section class="catalog-group" id="aventura" aria-labelledby="aventura-title">
+          <h3 id="aventura-title">Aventura e casuais</h3>
+          <ul class="catalog-grid">
+      <li class="catalog-card" data-game="br.com.fxgames.gocapy">
+        <a class="catalog-cover legacy" href="https://play.google.com/store/apps/details?id=br.com.fxgames.gocapy" aria-label="Ver Go Capy no Google Play"><img src="catalogo/gocapy-capa.webp" alt="" loading="lazy" decoding="async"></a>
+        <div class="catalog-copy with-icon"><a class="small-icon" href="https://play.google.com/store/apps/details?id=br.com.fxgames.gocapy" aria-label="Ver Go Capy no Google Play"><img src="catalogo/gocapy-icon.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></a><h4>Go Capy</h4><p>Uma aventura casual com a capivara mais determinada.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.gocapy" aria-label="Ver Go Capy no Google Play">Google Play <span aria-hidden="true">↗</span></a></div>
+      </li>
+      <li class="catalog-card" id="padaria-do-zeca" data-game="br.com.cacaugames.padariadozeca">
+        <a class="catalog-cover legacy banner" href="https://play.google.com/store/apps/details?id=br.com.cacaugames.padariadozeca" aria-label="Padaria do Zeca na Google Play" target="_blank" rel="noopener"><img src="catalogo/vitrine/padaria-feature.webp" alt="" loading="lazy" decoding="async"></a>
+        <div class="catalog-copy with-icon"><a class="small-icon" href="https://play.google.com/store/apps/details?id=br.com.cacaugames.padariadozeca" aria-label="Padaria do Zeca na Google Play" target="_blank" rel="noopener"><img src="catalogo/vitrine/padaria-icone.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></a><h4>Padaria do Zeca</h4><p>Combine pães e doces e avance pelas fases da padaria.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.cacaugames.padariadozeca" aria-label="Padaria do Zeca na Google Play" target="_blank" rel="noopener">Google Play ↗</a></div>
+      </li>
+          </ul>
         </section>
         <section class="catalog-group" id="mais-jogos" aria-labelledby="mais-jogos-title">
           <h3 id="mais-jogos-title">Mais jogos</h3>
@@ -174,10 +186,6 @@
         <a class="catalog-cover legacy banner" href="https://play.google.com/store/apps/details?id=br.com.fxgames.atlasempixels" aria-label="Ver Atlas em Pixels no Google Play"><img src="catalogo/atlasempixels-feature-pt-br.png" alt="" loading="lazy" decoding="async"></a>
         <div class="catalog-copy with-icon"><a class="small-icon" href="https://play.google.com/store/apps/details?id=br.com.fxgames.atlasempixels" aria-label="Ver Atlas em Pixels no Google Play"><img src="catalogo/atlasempixels-icon.png" width="48" height="48" alt="" loading="lazy" decoding="async"></a><h4>Atlas em Pixels</h4><p>Resolva nonogramas e descubra o Pantanal pixel por pixel.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.atlasempixels" aria-label="Ver Atlas em Pixels no Google Play">Google Play <span aria-hidden="true">↗</span></a></div>
       </li>
-      <li class="catalog-card" id="padaria-do-zeca" data-game="br.com.cacaugames.padariadozeca">
-        <a class="catalog-cover legacy banner" href="https://play.google.com/store/apps/details?id=br.com.cacaugames.padariadozeca" aria-label="Padaria do Zeca na Google Play" target="_blank" rel="noopener"><img src="catalogo/vitrine/padaria-feature.webp" alt="" loading="lazy" decoding="async"></a>
-        <div class="catalog-copy with-icon"><a class="small-icon" href="https://play.google.com/store/apps/details?id=br.com.cacaugames.padariadozeca" aria-label="Padaria do Zeca na Google Play" target="_blank" rel="noopener"><img src="catalogo/vitrine/padaria-icone.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></a><h4>Padaria do Zeca</h4><p>Combine pães e doces e avance pelas fases da padaria.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.cacaugames.padariadozeca" aria-label="Padaria do Zeca na Google Play" target="_blank" rel="noopener">Google Play ↗</a></div>
-      </li>
       <li class="catalog-card" data-game="br.com.fxgames.campominado">
         <a class="catalog-cover legacy banner" href="https://play.google.com/store/apps/details?id=br.com.fxgames.campominado" aria-label="Ver Campo Minado no Google Play"><img src="catalogo/campominado-feature-pt-br.png" alt="" loading="lazy" decoding="async"></a>
         <div class="catalog-copy with-icon"><a class="small-icon" href="https://play.google.com/store/apps/details?id=br.com.fxgames.campominado" aria-label="Ver Campo Minado no Google Play"><img src="catalogo/campominado-icon.png" width="48" height="48" alt="" loading="lazy" decoding="async"></a><h4>Campo Minado</h4><p>Use as pistas para abrir as casas seguras e marcar as minas.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.campominado" aria-label="Ver Campo Minado no Google Play">Google Play <span aria-hidden="true">↗</span></a></div>
@@ -213,17 +221,9 @@
       </li>
           </ul>
         </section>
-        <section class="catalog-group" id="aventura" aria-labelledby="aventura-title">
-          <h3 id="aventura-title">Aventura</h3>
-          <ul class="catalog-grid">
-      <li class="catalog-card" data-game="br.com.fxgames.gocapy">
-        <a class="catalog-cover legacy" href="https://play.google.com/store/apps/details?id=br.com.fxgames.gocapy" aria-label="Ver Go Capy no Google Play"><img src="catalogo/gocapy-capa.webp" alt="" loading="lazy" decoding="async"></a>
-        <div class="catalog-copy with-icon"><a class="small-icon" href="https://play.google.com/store/apps/details?id=br.com.fxgames.gocapy" aria-label="Ver Go Capy no Google Play"><img src="catalogo/gocapy-icon.webp" width="48" height="48" alt="" loading="lazy" decoding="async"></a><h4>Go Capy</h4><p>Uma aventura casual com a capivara mais determinada.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.gocapy" aria-label="Ver Go Capy no Google Play">Google Play <span aria-hidden="true">↗</span></a></div>
-      </li>
-          </ul>
-        </section>
       </div>
     </section>
+    <section class="section intro"><h2>Jogar, pensar<br>e respirar.</h2><p>Criamos puzzles acessíveis, bonitos e diretos ao ponto. Sem contas obrigatórias: abra, entenda e comece a jogar.</p></section>
     <section class="section final"><h2>Uma pausa<br>bem jogada.</h2><div><a href="https://play.google.com/store/apps/dev?id=7315508889704537519" target="_blank" rel="noopener">Todos na Google Play ↗</a><br><br><a href="privacy-policy.html">Política de privacidade</a></div></section>
   </main>
   <footer><span>© 2026 Cacau Games</span><span>Feito com cuidado para quem gosta de pensar.</span></footer>
