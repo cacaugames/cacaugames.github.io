@@ -15,7 +15,7 @@
 .catalog-cover.curated { background:radial-gradient(ellipse at 32% 32%,#fff8ecaa,transparent 55%),var(--game-bg); }
 .catalog-cover.curated::before { content:""; position:absolute; width:68%; aspect-ratio:1; left:-15%; top:-50%; border-radius:50%; border:1px solid var(--game-accent); box-shadow:0 0 0 22px color-mix(in srgb,var(--game-accent) 20%,transparent),0 0 0 44px color-mix(in srgb,var(--game-accent) 12%,transparent); opacity:.6; }
 .catalog-cover .cover-icon { position:absolute; left:9%; top:50%; width:39%; height:auto; aspect-ratio:1; border-radius:22%; object-fit:cover; transform:translateY(-50%) rotate(-8deg); box-shadow:0 10px 26px #29141027; }
-.catalog-cover .cover-screen { position:absolute; width:48%; height:auto; top:10%; right:5%; border-radius:5px; border:1px solid #fff9ee; box-shadow:0 12px 30px #27190f40; transform:rotate(7deg); }
+.catalog-cover .cover-screen { position:absolute; width:auto; height:80%; top:10%; right:5%; border-radius:5px; border:1px solid #fff9ee; box-shadow:0 12px 30px #27190f40; transform:rotate(7deg); }
 .catalog-card:hover .cover-screen, .catalog-card:focus-within .cover-screen { transform:translateY(-4%) rotate(3deg); }
 .catalog-cover.legacy img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; }
 .catalog-cover.legacy.banner img { object-fit:cover; }
@@ -25,6 +25,7 @@
 .catalog-copy h4 { margin:0; font-size:1rem; line-height:1.2; letter-spacing:-.02em; overflow-wrap:anywhere; }
 .catalog-copy p { color:#654c3c; margin:4px 0 0; font-size:.82rem; line-height:1.3; }
 .catalog-play,.catalog-status { min-height:44px; display:inline-flex; align-items:center; gap:6px; color:#713f27; font-weight:775; font-size:.85rem; justify-self:start; text-decoration:none; }
+.catalog-versions { display:flex; flex-wrap:wrap; column-gap:12px; }
 .catalog-play span { transition:transform .2s; }
 .catalog-play:hover span { transform:translate(2px,-2px); }
 .catalog-play:focus-visible,.catalog-nav a:focus-visible { outline:2px solid #803c25; outline-offset:3px; border-radius:3px; }
