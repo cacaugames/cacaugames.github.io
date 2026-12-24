@@ -31,19 +31,12 @@
       <div class="catalog-shell">
         <p class="catalog-kicker">A coleção Cacau Games</p>
         <h2 id="titulo-jogos">Conheça os jogos</h2>
-        <nav class="catalog-nav" aria-label="Seções do catálogo"><a href="#novo-visual">Novo visual</a><a href="#aventura">Aventura e casuais</a><a href="#mais-jogos">Mais jogos</a><a href="#utilitarios">Apps úteis</a></nav>
-        <!-- A ordem é editorial. Manter os jogos na sequência aprovada e atualizar as artes quando a nova ficha estiver pública. -->
-        <section class="catalog-group" id="novo-visual" aria-labelledby="novo-visual-title">
-          <h3 id="novo-visual-title">De cara nova</h3>
-          <p>Os primeiros clássicos redesenhados pela Cacau Games.</p>
+        <nav class="catalog-nav" aria-label="Seções do catálogo"><a href="#principais">Mais jogados</a><a href="#aventura">Aventura e casuais</a><a href="#mais-jogos">Mais jogos</a><a href="#utilitarios">Apps úteis</a></nav>
+        <!-- Destaques: seis maiores bases de dispositivos ativos mensais da Google Play, agrupando as edições grátis e Premium. -->
+        <section class="catalog-group" id="principais" aria-labelledby="principais-title">
+          <h3 id="principais-title">Mais jogados</h3>
+          <p>Os preferidos de quem joga com a Cacau Games.</p>
           <ol class="catalog-grid featured-grid">
-      <li class="catalog-card fresh" id="sudoku" data-game="br.com.fxgames.sudoku">
-        <a class="catalog-cover curated" style="--game-bg:#e7eddf;--game-accent:#829779" href="https://play.google.com/store/apps/details?id=br.com.fxgames.sudoku" aria-label="Ver Sudoku grátis no Google Play">
-          <img class="cover-icon" src="catalogo/vitrine/sudoku-icone.webp" width="256" height="256" alt="" decoding="async">
-          <img class="cover-screen" src="catalogo/vitrine/sudoku-partida.webp" width="414" height="920" alt="Partida de Sudoku grátis" loading="lazy" decoding="async">
-        </a>
-        <div class="catalog-copy"><h4>Sudoku</h4><p>Jogue o Sudoku clássico e os desafios diários na edição grátis. A edição Premium oferece o Sudoku clássico sem anúncios.</p><div class="catalog-versions"><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.sudoku" aria-label="Ver Sudoku grátis no Google Play">Grátis <span aria-hidden="true">↗</span></a><a class="catalog-play" id="sudoku-premium" href="https://play.google.com/store/apps/details?id=br.com.fxgames.sudoku.premium" aria-label="Ver Sudoku Premium no Google Play">Premium <span aria-hidden="true">↗</span></a></div></div>
-      </li>
       <li class="catalog-card fresh" id="mastermind" data-game="br.com.fxgames.jogodasenha">
         <a class="catalog-cover curated" style="--game-bg:#eadce9;--game-accent:#996694" href="https://play.google.com/store/apps/details?id=br.com.fxgames.jogodasenha" aria-label="Ver Mastermind no Google Play">
           <img class="cover-icon" src="catalogo/vitrine/mastermind-icone.webp" width="256" height="256" alt="" decoding="async">
@@ -51,12 +44,33 @@
         </a>
         <div class="catalog-copy"><h4>Mastermind</h4><p>Descubra a sequência secreta de cores, uma tentativa por vez.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.jogodasenha" aria-label="Ver Mastermind no Google Play">Google Play <span aria-hidden="true">↗</span></a></div>
       </li>
+      <li class="catalog-card updated-cacau" id="jogo-da-velha" data-game="br.com.fxgames.jogodavelha">
+        <a class="catalog-cover curated" style="--game-bg:#e9e5db;--game-accent:#6178a1" href="https://play.google.com/store/apps/details?id=br.com.fxgames.jogodavelha" aria-label="Ver Jogo da Velha grátis no Google Play">
+          <img class="cover-icon" src="catalogo/vitrine/jogo-da-velha-icone.webp" width="256" height="256" alt="" loading="lazy" decoding="async">
+          <img class="cover-screen" src="catalogo/vitrine/jogo-da-velha-partida.webp" width="440" height="871" alt="Partida de Jogo da Velha grátis" loading="lazy" decoding="async">
+        </a>
+        <div class="catalog-copy"><h4>Jogo da Velha</h4><p>Enfrente a IA ou jogue em dupla. A edição grátis tem desafio diário e a Premium inclui séries em dupla sem anúncios.</p><div class="catalog-versions"><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.jogodavelha" aria-label="Ver Jogo da Velha grátis no Google Play">Grátis <span aria-hidden="true">↗</span></a><a class="catalog-play" id="jogo-da-velha-premium" href="https://play.google.com/store/apps/details?id=br.com.fxgames.jogodavelha.premium" aria-label="Ver Jogo da Velha Premium no Google Play">Premium <span aria-hidden="true">↗</span></a></div></div>
+      </li>
+      <li class="catalog-card fresh" id="sudoku" data-game="br.com.fxgames.sudoku">
+        <a class="catalog-cover curated" style="--game-bg:#e7eddf;--game-accent:#829779" href="https://play.google.com/store/apps/details?id=br.com.fxgames.sudoku" aria-label="Ver Sudoku grátis no Google Play">
+          <img class="cover-icon" src="catalogo/vitrine/sudoku-icone.webp" width="256" height="256" alt="" decoding="async">
+          <img class="cover-screen" src="catalogo/vitrine/sudoku-partida.webp" width="414" height="920" alt="Partida de Sudoku grátis" loading="lazy" decoding="async">
+        </a>
+        <div class="catalog-copy"><h4>Sudoku</h4><p>Jogue o Sudoku clássico e os desafios diários na edição grátis. A edição Premium oferece o Sudoku clássico sem anúncios.</p><div class="catalog-versions"><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.sudoku" aria-label="Ver Sudoku grátis no Google Play">Grátis <span aria-hidden="true">↗</span></a><a class="catalog-play" id="sudoku-premium" href="https://play.google.com/store/apps/details?id=br.com.fxgames.sudoku.premium" aria-label="Ver Sudoku Premium no Google Play">Premium <span aria-hidden="true">↗</span></a></div></div>
+      </li>
       <li class="catalog-card fresh" id="resta-um" data-game="br.com.fxgames.restaum.free">
         <a class="catalog-cover curated" style="--game-bg:#dce9e1;--game-accent:#498475" href="https://play.google.com/store/apps/details?id=br.com.fxgames.restaum.free" aria-label="Ver Resta Um no Google Play">
           <img class="cover-icon" src="catalogo/vitrine/resta-um-icone.webp" width="256" height="256" alt="" decoding="async">
           <img class="cover-screen" src="catalogo/vitrine/resta-um-partida.webp" width="440" height="782" alt="Partida de Resta Um" loading="lazy" decoding="async">
         </a>
         <div class="catalog-copy"><h4>Resta Um</h4><p>Salte sobre as peças até sobrar só uma no tabuleiro.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.restaum.free" aria-label="Ver Resta Um no Google Play">Google Play <span aria-hidden="true">↗</span></a></div>
+      </li>
+      <li class="catalog-card updated-cacau" id="forca-com-dicas" data-game="com.projetos.forca.tematica">
+        <a class="catalog-cover curated" style="--game-bg:#f3dce1;--game-accent:#a63d62" href="https://play.google.com/store/apps/details?id=com.projetos.forca.tematica" aria-label="Ver Jogo da Forca com Dicas no Google Play">
+          <img class="cover-icon" src="catalogo/vitrine/forca-icone.webp" width="256" height="256" alt="" loading="lazy" decoding="async">
+          <img class="cover-screen" src="catalogo/vitrine/forca-partida.webp" width="440" height="911" alt="Partida do Jogo da Forca com Dicas, com balões e pistas" loading="lazy" decoding="async">
+        </a>
+        <div class="catalog-copy"><p><small>✦ Família Cacau</small></p><h4>Jogo da Forca com Dicas</h4><p>Escolha um tema, use a dica e descubra a palavra letra por letra.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=com.projetos.forca.tematica" aria-label="Ver Jogo da Forca com Dicas no Google Play">Google Play <span aria-hidden="true">↗</span></a></div>
       </li>
       <li class="catalog-card fresh" id="criptograma" data-game="br.com.fxgames.jornadadaspalavras">
         <a class="catalog-cover curated" style="--game-bg:#f2e3cd;--game-accent:#b48a50" href="https://play.google.com/store/apps/details?id=br.com.fxgames.jornadadaspalavras" aria-label="Ver Criptograma no Google Play">
@@ -82,21 +96,7 @@
         </section>
         <section class="catalog-group" id="mais-jogos" aria-labelledby="mais-jogos-title">
           <h3 id="mais-jogos-title">Mais jogos</h3>
-          <ol class="catalog-grid" start="6">
-      <li class="catalog-card updated-cacau" id="jogo-da-velha" data-game="br.com.fxgames.jogodavelha">
-        <a class="catalog-cover curated" style="--game-bg:#e9e5db;--game-accent:#6178a1" href="https://play.google.com/store/apps/details?id=br.com.fxgames.jogodavelha" aria-label="Ver Jogo da Velha grátis no Google Play">
-          <img class="cover-icon" src="catalogo/vitrine/jogo-da-velha-icone.webp" width="256" height="256" alt="" loading="lazy" decoding="async">
-          <img class="cover-screen" src="catalogo/vitrine/jogo-da-velha-partida.webp" width="440" height="871" alt="Partida de Jogo da Velha grátis" loading="lazy" decoding="async">
-        </a>
-        <div class="catalog-copy"><h4>Jogo da Velha</h4><p>Enfrente a IA ou jogue em dupla. A edição grátis tem desafio diário e a Premium inclui séries em dupla sem anúncios.</p><div class="catalog-versions"><a class="catalog-play" href="https://play.google.com/store/apps/details?id=br.com.fxgames.jogodavelha" aria-label="Ver Jogo da Velha grátis no Google Play">Grátis <span aria-hidden="true">↗</span></a><a class="catalog-play" id="jogo-da-velha-premium" href="https://play.google.com/store/apps/details?id=br.com.fxgames.jogodavelha.premium" aria-label="Ver Jogo da Velha Premium no Google Play">Premium <span aria-hidden="true">↗</span></a></div></div>
-      </li>
-      <li class="catalog-card updated-cacau" id="forca-com-dicas" data-game="com.projetos.forca.tematica">
-        <a class="catalog-cover curated" style="--game-bg:#f3dce1;--game-accent:#a63d62" href="https://play.google.com/store/apps/details?id=com.projetos.forca.tematica" aria-label="Ver Jogo da Forca com Dicas no Google Play">
-          <img class="cover-icon" src="catalogo/vitrine/forca-icone.webp" width="256" height="256" alt="" loading="lazy" decoding="async">
-          <img class="cover-screen" src="catalogo/vitrine/forca-partida.webp" width="440" height="911" alt="Partida do Jogo da Forca com Dicas, com balões e pistas" loading="lazy" decoding="async">
-        </a>
-        <div class="catalog-copy"><p><small>✦ Família Cacau</small></p><h4>Jogo da Forca com Dicas</h4><p>Escolha um tema, use a dica e descubra a palavra letra por letra.</p><a class="catalog-play" href="https://play.google.com/store/apps/details?id=com.projetos.forca.tematica" aria-label="Ver Jogo da Forca com Dicas no Google Play">Google Play <span aria-hidden="true">↗</span></a></div>
-      </li>
+          <ol class="catalog-grid" start="7">
       <li class="catalog-card updated-cacau" id="caca-palavras" data-game="br.com.fxgames.wordsearch.free">
         <a class="catalog-cover curated" style="--game-bg:#eee4d3;--game-accent:#69763e" href="https://play.google.com/store/apps/details?id=br.com.fxgames.wordsearch.free" aria-label="Ver Caça Palavras em Português no Google Play">
           <img class="cover-icon" src="catalogo/vitrine/caca-palavras-icone.webp" width="256" height="256" alt="" loading="lazy" decoding="async">
